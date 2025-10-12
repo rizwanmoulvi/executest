@@ -1,0 +1,18 @@
+# Example configuration for Executest
+# Copy this to local.yaml and customize
+
+ethereum_node_url: "ws://localhost:8546"
+redis_url: "redis://localhost:6379"
+prometheus_port: 9090
+grafana_port: 3000
+
+clients:
+  geth:
+    enabled: true
+    nodes: 10
+  besu:
+    enabled: true
+    nodes: 10
+  nethermind:
+    enabled: true
+    nodes: 10
