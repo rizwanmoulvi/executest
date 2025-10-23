@@ -1,0 +1,38 @@
+network:
+  chain_id: 1337
+  consensus: pos
+  genesis: ./config/genesis.json
+  network_id: 1337
+  
+clients:
+  geth:
+    count: 34
+    version: "1.13.5"
+    sync_mode: snap
+    port_start: 30303
+    rpc_port_start: 8545
+    
+  besu:
+    count: 33
+    version: "23.10.2"
+    consensus: qbft
+    port_start: 30403
+    rpc_port_start: 8645
+    
+  nethermind:
+    count: 33
+    version: "1.25.4"
+    pruning: full
+    port_start: 30503
+    rpc_port_start: 8745
+
+resources:
+  cpu_per_node: 2
+  memory_per_node: 4096
+  disk_per_node: 20GB
+  
+monitoring:
+  prometheus: true
+  grafana: true
+  metrics_port: 9090
+  grafana_port: 3000
